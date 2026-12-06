@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0d1425">
+  <meta name="description" content="Tax Quest Academy — learn taxation through missions, quizzes and practical challenges.">
+  <title>Tax Quest Academy | Learn taxation by playing</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/styles.css">
+  <script defer src="/app.js"></script>
+</head>
+<body>
+  <div class="ambient ambient-one"></div><div class="ambient ambient-two"></div>
+  <header class="topbar">
+    <a class="brand" href="/" aria-label="Tax Quest home"><span class="brand-mark">TQ</span><span>tax<span class="brand-accent">quest</span><small>ACADEMY</small></span></a>
+    <nav class="main-nav" aria-label="Main navigation">
+      <button class="nav-link active" data-nav="home">Learning worlds</button>
+      <button class="nav-link" data-nav="calculator">Tax lab</button>
+    </nav>
+    <div id="top-account" class="top-account"><a class="admin-link" href="/admin">Admin portal ↗</a><button class="button button-small button-primary" data-action="show-auth">Sign in</button></div>
+  </header>
+
+  <main id="app" class="page-shell" aria-live="polite">
+    <section class="hero-grid">
+      <div class="hero-copy">
+        <div class="eyebrow"><span class="live-dot"></span> YOUR TAX LEARNING ADVENTURE STARTS HERE</div>
+        <h1>Turn tax knowledge<br>into <span class="gradient-text">real skills.</span></h1>
+        <p class="hero-subtitle">Learn taxation one mission at a time. Explore Pakistan's tax concepts, solve challenges, collect XP and build professional confidence.</p>
+        <div class="hero-actions"><button class="button button-primary" data-action="show-auth">Start your quest <span>→</span></button><a class="text-link" href="#worlds">Explore learning worlds ↓</a></div>
+        <div class="hero-proof"><div class="avatar-stack"><i>📚</i><i>🧮</i><i>🏆</i></div><span>Beginner friendly · Learn at your own pace</span></div>
+      </div>
+      <div class="hero-art" aria-label="Game progress illustration">
+        <div class="orbit orbit-a"></div><div class="orbit orbit-b"></div>
+        <div class="hero-core"><div class="core-icon">⚖️</div><span>TAX QUEST</span><strong>LEVEL UP</strong><small>KNOWLEDGE IS POWER</small></div>
+        <div class="float-card float-xp"><span class="float-icon">⚡</span><div><b>+50 XP</b><small>Every mission counts</small></div></div>
+        <div class="float-card float-badge"><span class="float-icon">🏅</span><div><b>New badges</b><small>Unlock your potential</small></div></div>
+        <div class="hero-spark spark-one">✦</div><div class="hero-spark spark-two">✧</div>
+      </div>
+    </section>
+
+    <section class="metrics-row" id="player-metrics">
+      <div class="metric"><span class="metric-icon">🗺️</span><div><b>5 learning worlds</b><small>From zero to professional</small></div></div>
+      <div class="metric"><span class="metric-icon">🎯</span><div><b>Mission-based learning</b><small>Lessons, quizzes and cases</small></div></div>
+      <div class="metric"><span class="metric-icon">🏆</span><div><b>Earn XP & badges</b><small>Track your progress</small></div></div>
+    </section>
+
+    <section id="auth-panel" class="auth-panel hidden"></section>
+
+    <section id="dashboard-strip" class="dashboard-strip hidden"></section>
+
+    <section id="worlds" class="section-block">
+      <div class="section-heading"><div><div class="eyebrow">CHOOSE YOUR NEXT MISSION</div><h2>Explore learning worlds</h2><p>Every world unlocks a new part of your taxation journey.</p></div><span class="section-count">01 — 05</span></div>
+      <div id="course-grid" class="course-grid"><div class="loading-card">Loading your learning worlds…</div></div>
+    </section>
+
+    <section id="main-content" class="main-content"></section>
+
+    <section class="feature-band">
+      <div><div class="eyebrow">LEARN · PRACTISE · GROW</div><h2>Small missions.<br><span class="gradient-text">Big progress.</span></h2><p>Build your knowledge with easy explanations, practical examples and quick quizzes. Your progress is saved to your student account.</p></div>
+      <div class="feature-checks"><div><span>✓</span> Simple lessons for beginners</div><div><span>✓</span> Quizzes with instant feedback</div><div><span>✓</span> Progress and XP tracking</div><div><span>✓</span> Practical, professional learning path</div></div>
+    </section>
+    <footer class="footer"><a class="brand" href="/"><span class="brand-mark">TQ</span><span>tax<span class="brand-accent">quest</span><small>ACADEMY</small></span></a><span>Learn taxation. Build confidence. Level up.</span><a href="/admin">Admin portal ↗</a></footer>
+  </main>
+  <div id="toast" class="toast" role="status"></div>
+</body>
+</html>
